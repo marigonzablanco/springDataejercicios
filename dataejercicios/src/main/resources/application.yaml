@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: dataejercicios
+  jpa:
+    database: postgresql
+    show-sql: true
+    hibernate:
+      ddl-auto: update #indicar como queremos que funcione hibernate. podemos poner 'create drop all'
+    database-platform: org.hibernate.dialect.PostgreSQLDialect # ya no es necesario, en algunos casos era neceario porque habia un error
+
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/jpa_data_01
+    username: postgres
+    password: Leo@leito
