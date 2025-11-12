@@ -28,12 +28,12 @@ public class Animal {
     @Column(length = 100, nullable = false)
     private String documento;
 
-    @OneToOne
-    @JoinColumn(name = "idEspecie", nullable = false, foreignKey = @ForeignKey(name = "FK_Animal_Especie"))
+    @ManyToOne
+    @JoinColumn(name = "id_Especie", nullable = false, foreignKey = @ForeignKey(name = "FK_Animal_Especie"))
     private Especie especie;
 
-    @OneToOne
-    @JoinColumn(name = "idZoo", nullable = false, foreignKey = @ForeignKey(name = "FK_Animal_Zoo"))
+    @ManyToOne
+    @JoinColumn(name = "id_Zoo", nullable = false, foreignKey = @ForeignKey(name = "FK_Animal_Zoo"))
     private Zoo zoo;
 
 }
