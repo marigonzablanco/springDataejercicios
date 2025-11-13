@@ -26,8 +26,8 @@ public class Asunto {
     private String estado;
 
 
-    @OneToOne
-    @JoinColumn()
+    @ManyToOne
+    @JoinColumn(name = "dni", foreignKey = @ForeignKey(name = "FK_ASUSNTOS_CLIENTES"))
     private Cliente cliente;
 
 }
